@@ -11,3 +11,4 @@ print(file.formatData().keys())
 
 print(file.getColumn('Transaction Type')[0])
 print(file.findTransactionType('Transaction Type','Debit','Credit',file.readFile()[0]))
+
